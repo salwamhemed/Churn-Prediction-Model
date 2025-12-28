@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/salwa/OneDrive/Desktop/churn%20predicition%20model/mlruns/279589746955267205/ad374205742f406bbda227c1a658499d/artifacts
+end_time: 1766763988984
+entry_point_name: ''
+experiment_id: '279589746955267205'
+lifecycle_stage: active
+run_id: ad374205742f406bbda227c1a658499d
+run_name: flawless-yak-962
+run_uuid: ad374205742f406bbda227c1a658499d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766763952336
+status: 3
+tags: []
+user_id: salwa
